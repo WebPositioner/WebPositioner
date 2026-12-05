@@ -1,6 +1,6 @@
 # Web Positioner
 
-**Your business, better positioned.**
+**Your Business, Better Positioned.**
 
 I'm Rizwan Muhammad, Founder & CEO of [WebPositioner](https://www.webpositioner.com) — premium domains, websites, hosting and SEO for growing businesses in South Korea and worldwide.
 
@@ -13,10 +13,7 @@ I'm Rizwan Muhammad, Founder & CEO of [WebPositioner](https://www.webpositioner.
 
 ## Domains for sale
 
-- [ChatbotPremium.com](https://www.chatbotpremium.com) — premium domain for the AI & chatbot industry
-- [SafeNails.kr](http://safenails.kr) — premium domain pair for nail salons (₩1,500,000)
-
-Safe escrow closing on every sale. Korean buyers receive a tax invoice (세금계산서).
+- [ChatbotPremium.com](https://www.chatbotpremium.com) — premium domain for the AI & chatbot industry ($850)
 
 ## Contact
 
